@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "tokenvalculate",
+        "uuid": 7380432,
+        "checksum": "xddenn"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
